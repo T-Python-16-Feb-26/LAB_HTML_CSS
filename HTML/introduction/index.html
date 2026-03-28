@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<body>
+    
+        <h2>Please fill the contact form</h2>
+
+<form method="get" action="" enctype="multipart/form-data">
+
+  <div>
+    <label for="name">Name: </label>
+    <input
+      name="name"
+      id="name"
+      type="text"
+      placeholder="enter your name"
+      maxlength="10"
+    >
+  </div>
+
+  <div>
+    <label for="email">Email: </label>
+    <input 
+      id="email"
+      type="email"
+      name="email"
+      placeholder="enter your email"
+    >
+  </div>
+
+  <div>
+    <label for="phone">Phone:</label>
+    <input 
+      type="tel" 
+      id="phone"
+      name="phone"
+      placeholder="050 123 4567"
+    >
+  </div>
+
+  <div>
+    <label for="refer">How did you hear about me?</label>
+    <select
+      name="refer" 
+      id="refer" 
+      required
+    >
+      <option value="" selected>select from the following...</option>
+      <option value="friend">From a friend</option>
+      <option value="social">Social media</option>
+      <option value="google">Google search</option>
+      <option value="googlemaps">Google maps</option>
+    </select>
+  </div>
+
+  <div>
+    <span>Gender:</span>
+    
+    <label for="male">male</label>
+    <input 
+      id="male"
+      type="radio" 
+      name="gender" 
+      value="male"
+    >
+    
+    <label for="female">female</label>
+    <input 
+      id="female" 
+      type="radio" 
+      name="gender" 
+      value="female"
+    >
+  </div>
+
+  <div>
+    <div>Which field you want to ask about?</div>
+
+    <div>
+      <input 
+        id="web"
+        type="checkbox" 
+        name="product"
+        value="web"
+      >
+      <label for="web">Web development</label>
+    </div>
+
+    <div>
+      <input 
+        id="AI" 
+        type="checkbox" 
+        name="product"
+        value="AI"
+      >
+      <label for="AI">AI</label>
+    </div>
+
+    <div>
+      <input 
+        id="project" 
+        type="checkbox" 
+        name="product"
+        value="project"
+      >
+      <label for="project">Project Management</label>
+    </div>
+  </div>
+
+
+  <div>
+    <label for="date">What is the appropirate date?</label>
+    <input 
+      id="date"
+      type="date"
+      name="date"
+    >
+  </div>
+    <div>
+    <label for="message">fell free to write: <br>
+       <input 
+       type="text"
+       id="message"
+       name="message"
+       placeholder="Write here ...">
+       
+    </label>
+  </div>
+  <div>
+    <label for="files">Attach a file (optional): </label>
+    <input 
+      type="file" 
+      id="files" 
+      name="files"
+      accept="application/pdf"
+      multiple
+    >
+  </div>
+
+  <div>
+    <button type="submit">send</button>
+    <input type="reset" value="clear"> 
+  </div>
+
+</form>
+
+
+</body>
+</html>
