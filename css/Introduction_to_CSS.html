@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>To Learn HTML & CSS</title>
+    <style>
+        /* 1. Basic Syntax & Selectors (Universal & Element) */
+        * {
+            box-sizing: border-box; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5; 
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Layout Basics: Centering */
+        }
+
+        /* 2. Text Styling & Box Model */
+        h1 {
+            color: #1a73e8;
+            text-align: center;
+            text-transform: uppercase;
+            border-bottom: 2px solid #1a73e8;
+            padding-bottom: 10px;
+        }
+
+        /* 3. Layout with Flexbox for Lists */
+        .lists-container {
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        /* 4. Table Styling */
+        table {
+            width: 100%;
+            max-width: 600px;
+            border-collapse: collapse;
+            background: white;
+            margin: 20px 0;
+        }
+
+        th {
+            background-color: #1a73e8;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        /* 5. Form Styling */
+        form {
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        input[type="text"], input[type="email"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #218838;
+        }
+
+        /* 6. Media Styling */
+        img, video {
+            border-radius: 8px;
+            margin-top: 20px;
+            border: 3px solid white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body dir="ltr">
+
+    <h1>Welcome to My Website</h1>
+    
+    <div style="text-align: center;">
+        <p>This is my first <b>website</b></p>
+        <p>This page is very <i><b>simple</b></i></p>
+        <p>Water is H<sub>2</sub>O</p>
+    </div>
+
+    <hr style="width: 80%;">
+
+    <div class="lists-container">
+        <ol> <b>My favorite colors:</b>
+            <li>Black</li>
+            <li>White</li>
+            <li>Red</li>
+        </ol>
+
+        <ul> <b>My favorite animals:</b>
+            <li>Dog</li>
+            <li>Cat</li>
+            <li>Lion</li>
+        </ul>
+    </div>
+
+    <p>To go to Google <a href="https://www.google.com/" target="_blank">click here</a></p>
+
+    <table>
+        <caption><b>My Information</b></caption>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>City</th>
+                <th>Country</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ahmed</td>
+                <td>20</td>
+                <td>Jeddah</td>
+                <td>Saudi Arabia</td>
+            </tr>
+            <tr>
+                <td>Mohamed</td>
+                <td>25</td>
+                <td>Jeddah</td>
+                <td>Saudi Arabia</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <form>
+        <h3>Register Now</h3>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <p><b>Gender</b></p>
+        <input type="radio" id="male" name="gender">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender">
+        <label for="female">Female</label>
+
+        <p><b>Hobbies</b></p>
+        <input type="checkbox" id="football" name="hobbies">
+        <label for="football">Football</label>
+        <input type="checkbox" id="swimming" name="hobbies">
+        <label for="swimming">Swimming</label>
+        
+        <br><br>
+        <input type="submit" value="Submit Information">
+    </form>
+
+    <img src="image.jpeg" height="200" width="300" alt="my image">
+    
+    <video width="350" height="250" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+</body>
+</html>

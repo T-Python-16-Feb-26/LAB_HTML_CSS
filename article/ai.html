@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Revolution | Discover the Future</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+
+    <style>
+        /* 1. Global Setup & Variables */
+        :root {
+            --bg-body: #ffffff;
+            --bg-alt: #f1f5f9;
+            --primary-navy: #0f172a;
+            --accent-blue: #2563eb;
+            --text-main: #334155;
+            --text-light: #ffffff;
+            --border: #e2e8f0;
+            --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 2. Advanced Responsive Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* 3. Navigation - Minimalist Modern */
+        nav {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Syncopate', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary-navy);
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary-navy);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-blue);
+        }
+
+        /* 4. Hero Section - Attractive Title */
+        header {
+            background-color: var(--bg-alt);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .category-tag {
+            background-color: var(--accent-blue);
+            color: var(--text-light);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+        }
+
+        header h1 {
+            font-family: 'Syncopate', sans-serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            color: var(--primary-navy);
+            margin-bottom: 1.5rem;
+            letter-spacing: -2px;
+        }
+
+        .lead-text {
+            font-size: 1.25rem;
+            color: var(--text-main);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* 5. Main Content Area (Layout Grid) */
+        main { margin-top: 80px; }
+
+        .content-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+
+        /* 6. Advanced Media Styling (Responsive Cards) */
+        .media-card {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 16px;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            border: 1px solid var(--border);
+            overflow: hidden;
+        }
+
+        .media-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        img, video {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block;
+        }
+
+        /* 7. Feature Grid (Cards) */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 80px 0;
+        }
+
+        .feature-card {
+            background-color: var(--bg-alt);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+        }
+
+        .feature-card:hover { background-color: var(--bg-body); border-color: var(--accent-blue); }
+
+        .feature-card h3 { color: var(--accent-blue); margin-bottom: 15px; }
+
+        /* 8. Modern Table */
+        .table-wrap { overflow-x: auto; margin: 80px 0; }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        th {
+            background-color: var(--primary-navy);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        td {
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+            color: var(--primary-navy);
+        }
+
+        /* 9. Footer */
+        footer {
+            background-color: var(--primary-navy);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        footer p { font-size: 0.85rem; opacity: 0.7; }
+
+        /* 10. Animations */
+        .fade-in { animation: fadeIn 1.2s ease; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* 11. Responsive Adjustments */
+        @media (max-width: 900px) {
+            .content-block { grid-template-columns: 1fr; gap: 40px; }
+            header h1 { font-size: 2.2rem; }
+            .nav-links { gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">AI FUTURE</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#pillars">Pillars</a></li>
+                <li><a href="#stats">Stats</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="fade-in">
+        <div class="container">
+            <span class="category-tag">Digital Transformation</span>
+            <h1>The Intelligence Revolution.</h1>
+            <p class="lead-text">Discover how synthetic cognition is redefining the infrastructure of global industries and human interaction.</p>
+        </div>
+    </header>
+
+    <main class="container fade-in">
+        <section id="about" class="content-block">
+            <div class="text-area">
+                <h2>Defining a New Era</h2>
+                <p>Modern Artificial Intelligence has transcended its origins as a mere tool. In the current landscape, it acts as a foundational layer for scientific discovery, architectural design, and economic modeling. It is the intelligence that runs the machine.</p>
+            </div>
+            <div class="media-card">
+                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="Artificial Neural Network Abstract">
+            </div>
+        </section>
+
+        <section id="pillars">
+            <h2>The Pillars of Autonomy</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Deep Learning</h3>
+                    <p>Unstructured data processing via multi-layered neural networks that constitutes animal brains.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Adaptive Robots</h3>
+                    <p>Physical agents with integrated swarm intelligence that learn from environmental interaction.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Predictive Analytics</h3>
+                    <p>Anticipating market shifts and healthcare crises before they occur with unparalleled precision.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-block" style="direction: rtl;"> <div class="text-area" style="direction: ltr;">
+                <h2>Autonomous Cognitive Agents</h2>
+                <p>We analyze the transition from localized machine learning models to distributed, autonomous cognitive agents capable of collaborative problem-solving across various networks.</p>
+            </div>
+            <div class="media-card">
+    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+        <iframe 
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 12px;"
+            src="https://www.youtube.com/embed/ad79nYk2keg" 
+            title="AI Revolution" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+        </section>
+
+        <section id="stats">
+            <h2>Comparative Industry Impact</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sector</th>
+                            <th>Key AI Implementation</th>
+                            <th>Efficiency Gain</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Healthcare</td>
+                            <td>Predictive Diagnostics</td>
+                            <td>+45%</td>
+                        </tr>
+                        <tr>
+                            <td>Finance</td>
+                            <td>High-Frequency Modeling</td>
+                            <td>Critical</td>
+                        </tr>
+                        <tr>
+                            <td>Logistics</td>
+                            <td>Autonomous Routing</td>
+                            <td>+62%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 THE AI SYMPOSIUM. ACCESSIBLE EDUCATION HUB.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
