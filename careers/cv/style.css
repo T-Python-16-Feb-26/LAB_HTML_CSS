@@ -536,6 +536,7 @@ span {
 }
 
 
+
 @media (max-width: 1200px) {
     html { font-size: 85%; }
     #home, #about, #projects { padding: 0 5%; }

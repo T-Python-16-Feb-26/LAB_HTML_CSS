@@ -4,17 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <!-- css link-->
     <link rel="stylesheet" href="style.css">
-    <!--bootstrap link-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-   <!--box icon-->
    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
-    <!--start header-->
-   <header id="header">
+    <header id="header">
     <nav id="navbar">
         <a href="" id="logo"> protfolio </a>
         <ul>
@@ -26,10 +22,7 @@
         </ul>
     </nav>
    </header>
-    <!--end header-->
-
-   <!--start home-->
-   <section id="home">
+    <section id="home">
     <div class="home-content">
         <h3>Hello, I'm</h3>
         <h1>Rimas Alshahrani</h1>
@@ -43,7 +36,9 @@
             <a href="https://www.linkedin.com/in/rimas-alshahrani" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
             <a href="https://github.com/RimasAlshahraniProjects" target="_blank"><i class='bx bxl-github'></i></a>
         </div>
-        <a href="#" class="btn">Download CV</a>
+        <a href="my_cv/Rimas_Alshahrani_CV(2).pdf" class="btn" download="Rimas_Alshahrani_CV">
+    Download CV <i class='bx bxs-download'></i>
+</a>
     </div>
 
     <div class="home-image">
@@ -52,9 +47,6 @@
 
    </section>
    
-   <!--end home-->
-
-   <!--start about me-->
    <section id="about">
      <div class="about-imege">
         <img src="images/bg-image.png" alt="">
@@ -68,54 +60,36 @@
             My expertise was sharpened at <b>Aramco’s EXPEC Advanced Research Center</b>, where I applied AI and Remote Sensing to solve complex industrial challenges. 
             I specialize in building intelligent, full-stack solutions that transform data into impactful digital experiences.
         </p>
-        <a href="#"class="btn">Read More</a>
+        <a href="#" class="btn" data-bs-toggle="modal" data-bs-target="#aboutModal">Read More</a>
         
       </div>
 
    </section>
-   <!--end about me-->
-   <!--start Projects -->
-
    <section id="projects" >
-   
 
-    <div class="card" style="width: 18rem;">
+<div class="card" style="width: 18rem;">
   <img src="images/trythlens_project_image.jpg" class="card-img-top" alt="...">
   <div class="card-body">
     <h5 class="card-title">TruthLens</h5>
     <p class="card-text">TruthLens is an AI-powered system that analyzes facial expressions and voice signals in real time <br>to detect emotions and support investigative decision-making.</p>
-    <a href="#" class="btn btn-primary">Go somewhere</a>
+    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#truthLensModal">Read More</a>
   </div>
-</div>
+ </div> 
 
 <div class="card" style="width: 18rem;">
   <img src="images/ub_project_image.jpg" class="card-img-top" alt="...">
   <div class="card-body">
     <h5 class="card-title">UB AI Assistant</h5>
     <p class="card-text">
-An AI-powered assistant that automates academic and administrative tasks <br> using RAG and NLP to deliver accurate, context-aware responses.</p>
-    <a href="#" class="btn btn-primary">Go somewhere</a>
+    An AI-powered assistant that automates academic and administrative tasks <br> using RAG and NLP to deliver accurate, context-aware responses.</p>
+    <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ubProjectModal">Read More</a>
   </div>
 </div>
-
-<!--
-<div class="card" style="width: 18rem;">
-  <img src="images/test-image.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Card title</h5>
-    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-    <a href="#" class="btn btn-primary">Go somewhere</a>
-  </div>
-</div>
--->
-
-   </section>
-  
-   <!--end Projects -->
 
 </section>
-<!-- start skills-->
- <section id="the-skills">
+  
+   </section>
+<section id="the-skills">
     <h1 class="sub-title">My <span>Skills</span></h1>
 
     <div id="Skills"> <div class="container1">
@@ -214,9 +188,6 @@ An AI-powered assistant that automates academic and administrative tasks <br> us
 </section>
 
     </div> </section>
-<!-- start skills-->
-
-   <!--start contact  -->
 <section class="contact" id="contact">
     <h2 class="heading">Contact <span>Me</span></h2>
 
@@ -238,8 +209,96 @@ An AI-powered assistant that automates academic and administrative tasks <br> us
     </form>
 </section>
 </section>
-    <!--end contact  -->
+    <div class="modal fade" id="aboutModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content" style="background: #131313; border: 2px solid #0ef; color: #fff; border-radius: 2rem;">
+                <div class="modal-header" style="border-bottom: 1px solid rgba(0,238,255,0.1);">
+                    <h5 class="modal-title" style="color: #0ef; font-size: 2rem;">Professional Journey</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" style="padding: 2rem; font-size: 1.4rem; line-height: 1.6;">
+                    <h4 style="color: #0ef;"><i class='bx bxs-graduation'></i> Education</h4>
+                    <ul>
+                        <li>Bachelor’s Degree in Computer Science – First-Class Honors, Bisha University (2025)</li>
+                        <li>Ongoing Training – Tuwaiq Academy (2026)</li>
+                        <li>Focused on Data Analysis, Web Development, Remote Sensing, and AI applications</li>
+                    </ul>
 
+                    <h4 style="color: #0ef; margin-top: 2rem;"><i class='bx bxs-briefcase'></i> Professional Experience</h4>
+                    <ul>
+                        <li><strong>Cooperative Training Intern – EXPEC ARC, Saudi Aramco (2025)</strong>
+                            <ul>
+                                <li>Remote sensing data analysis and geohazard assessment using ArcGIS.</li>
+                                <li>AI-based image classification (SVM, Maximum Likelihood).</li>
+                                <li>Developed educational website for remote sensing concepts.</li>
+                            </ul>
+                        </li>
+                        <li style="margin-top: 10px;"><strong>Developer – UB AI Assistant Project</strong>
+                            <ul>
+                                <li>Built an intelligent system using GPT-based models and RAG.</li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <h4 style="color: #0ef; margin-top: 2rem;"><i class='bx bxs-certification'></i> Certifications & Languages</h4>
+                    <ul>
+                        <li>Remote Sensing and GIS Workshop – Aramco EXPEC ARC</li>
+                        <li>AI & ML Courses (Python, TensorFlow, Deep Learning)</li>
+                        <li>Arabic (Native) | English (Professional Proficiency)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="truthLensModal" tabindex="-1" aria-labelledby="truthLensModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content" style="background: #131313; border: 2px solid #0ef; color: #fff; border-radius: 2rem;">
+            <div class="modal-header" style="border-bottom: 1px solid rgba(0,238,255,0.1);">
+                <h5 class="modal-title" id="truthLensModalLabel" style="color: #0ef; font-size: 2rem;">Technologies Used</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" style="padding: 2rem; font-size: 1.3rem; line-height: 1.8;">
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bxl-python'></i> Programming Language:</strong> Python</li>
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bx-code-block'></i> Web Development:</strong> HTML, CSS, JavaScript</li>
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bx-brain'></i> AI & Deep Learning:</strong> Convolutional Neural Networks (CNN)</li>
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bx-camera-home'></i> Computer Vision:</strong> OpenCV, Facial Expression Recognition (FER2013)</li>
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bx-volume-full'></i> Audio Processing:</strong> Librosa, Speech Emotion Recognition (TESS dataset)</li>
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bx-cube-alt'></i> Frameworks & Libraries:</strong> TensorFlow / Keras</li>
+                    <li style="margin-bottom: 12px;"><strong style="color: #0ef;"><i class='bx bx-scan'></i> Multimodal Analysis:</strong> Integration of visual (face), audio (voice), and gaze tracking</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="ubProjectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content" style="background: #131313; border: 2px solid #0ef; color: #fff; border-radius: 2rem;">
+            <div class="modal-header" style="border-bottom: 1px solid rgba(0,238,255,0.1);">
+                <h5 class="modal-title" style="color: #0ef; font-size: 2rem;">Technologies Used</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" style="padding: 2rem; font-size: 1.3rem; line-height: 1.8;">
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bx-code-alt'></i> Programming Languages:</strong> Python, JavaScript</li>
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bxl-html5'></i> Web Development:</strong> HTML, CSS</li>
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bx-brain'></i> AI & NLP:</strong> GPT-based models</li>
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bx-git-repo-forked'></i> Techniques:</strong> Retrieval-Augmented Generation (RAG), Few-Shot Prompting</li>
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bx-data'></i> Data Handling:</strong> Structured & unstructured data processing</li>
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bx-bot'></i> System Design:</strong> Conversational AI (chatbot interface)</li>
+                    <li style="margin-bottom: 15px;"><strong style="color: #0ef;"><i class='bx bx-link-alt'></i> Integration:</strong> API-based architecture</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="script.js"></script>
     <script src="https://unpkg.com/scrollreveal"></script>
   <script src="script.js"></script>
 </body>
