@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space</title>
+</head>
+<body>
+    <div id="home">
+        <nav>
+            <strong>Space</strong>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#planets">Planets</a></li>
+                <li><a href="#quiz">Test Your Knowledge</a></li>
+            </ul>
+        </nav>
+        <hr>
+        <div class="content">
+            <img src="imags/The solar system.jpg" height="200" width="400" alt="The solar system image">
+            <h1>The <br>Solar <br>System</h1>
+            <p> A journey to explore the eight planets orbiting the Sun</p>
+            <a href="#" class="btn"> Learn moer</a>
+        </div>
+        <hr>
+
+    </div>
+    <section id="planets">
+    <table border="1" width="100%" cellpadding="8">
+        <tr>
+            <th>Planet Name</th>
+            <th>Type</th>
+            <th>Key Feature</th>
+        </tr>
+        <tr>
+            <td>The Sun</td>
+            <td>Star</td>
+            <td>The center of our solar system.</td>
+        </tr>
+        <tr>
+            <td>Mercury</td>
+            <td>Planet</td>
+            <td>The smallest and closest planet to the Sun.</td>
+        </tr>
+        <tr>
+            <td>Venus</td>
+            <td>Planet</td>
+            <td>The hottest planet with a very thick atmosphere.</td>
+        </tr>
+        <tr>
+            <td>Earth</td>
+            <td>Planet</td>
+            <td>Our home and the only planet with life.</td>
+        </tr>
+        <tr>
+            <td>Mars</td>
+            <td>Planet</td>
+            <td>The Red Planet and home to huge volcanoes.</td>
+        </tr>
+        <tr>
+            <td>Jupiter</td>
+            <td>Gas Giant</td>
+            <td>The largest planet in our solar system.</td>
+        </tr>
+        <tr>
+            <td>Saturn</td>
+            <td>Gas Giant</td>
+            <td>Famous for its beautiful and bright rings.</td>
+        </tr>
+        <tr>
+            <td>Uranus</td>
+            <td>Ice Giant</td>
+            <td>A cold planet that rotates on its side.</td>
+        </tr>
+        <tr>
+            <td>Neptune</td>
+            <td>Ice Giant</td>
+            <td>The farthest planet from the Sun.</td>
+        </tr>
+    </table>
+</section>
+<hr>
+<section id="quiz">
+    <h2>Test Your Knowledge</h2>
+
+    <p>1. Which planet is the smallest in our solar system?</p>
+    <input type="radio" name="q1" id="Mercury">
+    <label for="Mercury">Mercury</label>
+    <input type="radio" name="q1" id="Mars">
+    <label for="Mars">Mars</label>
+    <input type="radio" name="q1" id="Venus">
+    <label for="Venus">Venus</label>
+
+    <p>2. Which planet is known as the "Red Planet"?</p>
+    <input type="radio" name="q2" id="Earth">
+    <label for="Earth">Earth</label>
+    <input type="radio" name="q2" id="Mars2"> <label for="Mars2">Mars</label>
+    <input type="radio" name="q2" id="Jupiter">
+    <label for="Jupiter">Jupiter</label>
+
+    <p>3. What is at the center of our solar system?</p>
+    <input type="radio" name="q3" id="Moon">
+    <label for="Moon">The Moon</label>
+    <input type="radio" name="q3" id="Earth2">
+    <label for="Earth2">The Earth</label>
+    <input type="radio" name="q3" id="Sun">
+    <label for="Sun">The Sun</label>
+
+    <br><br>
+    <button type="submit">Submit My Answers</button>
+</section>
+<hr>
+<section id="new">
+    <h2>Explore the Universe</h2> 
+    <video controls width="500" height="500">
+        <source src="vidoes/WhatsApp Video 2026-03-30 at 9.04.36 PM.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+<section id="join-mission">
+    <hr>
+    <h2>Join the Space Mission</h2>
+    <p>Are you ready to explore the unknown? Fill out this application to join our next mission!</p>
+    
+    <form action="#">
+        <label for="full-name">Full Name:</label><br>
+        <input type="text" id="full-name" name="full-name" placeholder="Enter your name" required>
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="name@space.com" required>
+        <br><br>
+
+        <label for="target-planet">Select Your Destination:</label><br>
+        <select id="target-planet" name="target-planet">
+            <option value="mars">Mars (The Red Planet)</option>
+            <option value="jupiter">Jupiter (The Giant)</option>
+            <option value="saturn">Saturn (The Rings)</option>
+            <option value="neptune">Neptune (The Cold)</option>
+        </select>
+        <br><br>
+
+        <label>Why do you want to travel to space?</label><br>
+        <textarea name="reason" rows="4" cols="40" placeholder="Tell us about your passion..."></textarea>
+        <br><br>
+
+        <input type="checkbox" id="terms" required>
+        <label for="terms">I agree to face the challenges of zero gravity.</label>
+        <br><br>
+
+        <button type="submit">Submit Application</button>
+    </form>
+</section>
+</body>
+</html>
