@@ -1,0 +1,344 @@
+*
+{
+  margin: 0;
+  padding: 0;
+}
+.container
+{
+    max-width: 1200px;
+    margin: auto;
+}
+#header {
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+    z-index: 1000;
+}
+
+#navbar {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px 0;
+}
+
+#navbar .logo img {
+    width: 50px;
+    height: 50px;
+}
+
+#navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+#navbar ul li {
+    margin: 0 15px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#navbar ul li a {
+    text-decoration: none;
+    color: black;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); 
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+
+
+#navbar ul li a:hover {
+    color: black; 
+    background-color: #f0f0f0; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); 
+    transform: translateY(-2px); 
+}
+#home {
+    background-image: url(images/The_AI_Revolution.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 0%;
+    padding-left: 5%;
+    color: white;
+    filter: brightness(0.7);
+    
+}
+
+#home h1 {
+
+   font-size: 3rem; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+   text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff; 
+
+}
+
+#home p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+#background_color {
+    background-color: #000000; 
+    padding: 60px 0; 
+    color: #ffffff; 
+    
+}
+
+#background_color .evolution-title
+
+{
+
+    color: #fff;
+    text-align: center;
+    font-size: 3rem; 
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 0 0 10px #00d4ff, 0 0 20px rgba(0, 212, 255, 0.5);
+    margin-bottom: 50px;
+    display: block; 
+    width: 100%;
+    margin-top: 5%;
+    margin-bottom: 2;
+
+}
+
+
+#evolution
+{
+    background-color:rgba(255, 255, 255, 0.1);
+    margin: auto;
+    padding: 2% 4%;
+    margin-bottom: 5%;
+    
+    
+    
+}
+
+.interactive-timeline {
+    max-width: 1000px;
+    background: rgba(250, 248, 248, 0.05); 
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-container {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.date-sidebar {
+    display: flex;
+    flex-direction: column;
+    border-left: 2px solid rgba(255, 255, 255, 0.1);
+    padding-left: 30px;
+}
+
+.date-sidebar label {
+    padding: 20px 0;
+    cursor: pointer;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 1.2rem;
+    position: relative;
+    transition: 0.3s;
+}
+
+.date-sidebar label::before {
+    content: '';
+    position: absolute;
+    left: -39px;
+    top: 26px;
+    width: 14px;
+    height: 14px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    transition: 0.3s;
+}
+
+#d1950:checked ~ .timeline-container label[for="d1950"],
+#d1997:checked ~ .timeline-container label[for="d1997"],
+#d2012:checked ~ .timeline-container label[for="d2012"],
+#dToday:checked ~ .timeline-container label[for="dToday"] {
+    color: #00d4ff;
+}
+
+#d1950:checked ~ .timeline-container label[for="d1950"]::before,
+#d1997:checked ~ .timeline-container label[for="d1997"]::before,
+#d2012:checked ~ .timeline-container label[for="d2012"]::before,
+#dToday:checked ~ .timeline-container label[for="dToday"]::before {
+    background: #00d4ff;
+    box-shadow: 0 0 10px #00d4ff;
+}
+
+.info-content {
+    display: none;
+    animation: fadeInRight 0.6s ease;
+    color: #fff;
+}
+
+#d1950:checked ~ .timeline-container .info-1950,
+#d1997:checked ~ .timeline-container .info-1997,
+#d2012:checked ~ .timeline-container .info-2012,
+#dToday:checked ~ .timeline-container .info-Today {
+    display: block;
+}
+
+input[type="radio"] { display: none; }
+
+
+
+@keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+#impact 
+{
+    background-color: black;
+    padding: 10%;
+   
+    
+}
+
+#impact h2{
+    color: #fff;
+    text-align: center;
+    margin-bottom: 3%;
+    font-size: 2.8rem; 
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 0 2px #00d4ff, 0 0 5px #00d4ff; 
+    
+
+}
+.col
+{
+    justify-content: space-around;
+    align-items: center;
+    
+    
+}
+
+#impact .card
+{
+    transition: transform 0.3s ease, shadow 0.3s ease;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+#impact .card-title
+{
+    color: #00d4ff; 
+    font-weight: bold;
+}
+
+#impact .card:hover
+{
+     
+    
+    transform: translateY(-10px); 
+    box-shadow : 0 10px 20px #00d4ff;  
+    cursor: pointer;
+
+}
+
+#future 
+{
+    background-color: black;
+    color: #ccc;
+
+}
+
+#future .future-title {
+    color: #fff;
+    text-align: center; 
+    font-size: 3rem; 
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 0 0 10px #00d4ff, 0 0 20px rgba(0, 212, 255, 0.5);
+    margin-bottom: 50px;
+    display: block; 
+    width: 100%;
+}
+
+#future .container {
+    display: grid;
+    
+    grid-template-columns: 0.4fr 0.6fr; 
+    gap: 40px; 
+    align-items: start; 
+    padding: 60px 0;
+}
+
+
+    
+
+ 
+.right_side ol {
+    list-style: none; 
+    padding: 0;
+}
+
+.right_side li {
+    margin-bottom: 25px;
+    padding-left: 15px;
+    border-left: 3px solid #007bff; 
+}
+
+
+#future .container > p:last-child {
+    grid-column: 1 / span 2; 
+    text-align: center;
+    font-style: italic;
+    font-size: 1.2rem;
+    margin-top: 50px;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+#final-touch {
+    background-color: #000; 
+    padding: 100px 20px;
+    color: #fff;
+}
+
+.quote {
+    font-size: 2.2rem;
+    font-weight: 300;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.blue {
+    color: #00d4ff; 
+    font-weight: bold;
+}
+
+.architect-text {
+    color: #888;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
