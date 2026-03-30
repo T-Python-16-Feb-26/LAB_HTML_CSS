@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+
+    <style>
+        body {
+            background-color: #b31ff7;
+            color: white;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+            
+        }
+
+        .d-block {
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        select.form-control {
+            height: 25px;
+        }
+
+        .form-control {
+            width: 98%;
+            padding: 5px;
+            border-radius: 5px;
+            border-style: solid;
+            border-width: 0px;
+            border-color: white;
+            height: 20px;
+        }
+
+        .container {
+            background-color: #4e0373;
+            width: 500px;
+            border-radius: 5px;
+            padding: 15px;
+            margin: auto;
+            margin-top: 100px;
+        }
+
+        .btn {
+            width: 80px;
+            padding: 5px;
+            border: 0;
+            border-radius: 5px;
+            font-size: 15px;
+            
+        }
+
+        .bg-orange {
+            background-color: orange;
+        }
+
+        .bg-green {
+            background-color: #0ed97d;
+        }
+        
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Please fill the contact form</h2>
+
+        <form method="get" action="" enctype="multipart/form-data">
+
+            <div class="form-group">
+                <label class="d-block" for="name">Name: </label>
+                <input
+                    name="name"
+                    id="name"
+                    type="text"
+                    placeholder="enter your name"
+                    maxlength="10"
+                    class="form-control"
+                >
+            </div>
+
+            <div class="form-group">
+                <label class="d-block" for="email">Email: </label>
+                <input 
+                    id="email"
+                    type="email"
+                    name="email"
+                    placeholder="enter your email"
+                    class="form-control"
+                >
+            </div>
+
+            <div class="form-group">
+                <label class="d-block" for="phone">Phone:</label>
+                <input 
+                    type="tel" 
+                    id="phone"
+                    name="phone"
+                    placeholder="050 123 4567"
+                    class="form-control"
+                >
+            </div>
+
+            <div class="form-group">
+                <label class="d-block" for="refer">How did you hear about me?</label>
+                <select
+                    name="refer" 
+                    id="refer" 
+                    required
+                    class="form-control"
+                >
+                    <option value="" selected>select from the following...</option>
+                    <option value="friend">From a friend</option>
+                    <option value="social">Social media</option>
+                    <option value="google">Google search</option>
+                    <option value="others">Others</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <span>Gender:</span>
+                
+                <label for="male">male</label>
+                <input 
+                    id="male"
+                    type="radio" 
+                    name="gender" 
+                    value="male"
+                >
+                
+                <label for="female">female</label>
+                <input 
+                    id="female" 
+                    type="radio" 
+                    name="gender" 
+                    value="female"
+                >
+            </div>
+
+            <div class="form-group">
+                <div>Which field you want to ask about?</div>
+
+                <div>
+                    <input 
+                        id="web"
+                        type="checkbox" 
+                        name="product"
+                        value="web"
+                    >
+                    <label for="web">Web development</label>
+                </div>
+
+                <div>
+                    <input 
+                        id="AI" 
+                        type="checkbox" 
+                        name="product"
+                        value="AI"
+                    >
+                    <label for="AI">AI</label>
+                </div>
+
+                <div>
+                    <input 
+                        id="project" 
+                        type="checkbox" 
+                        name="product"
+                        value="project"
+                    >
+                    <label for="project">Project Management</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="d-block" for="date">What is the appropriate date?</label>
+                <input 
+                    id="date"
+                    type="date"
+                    name="date"
+                    class="form-control"
+                >
+            </div>
+
+            <div class="form-group">
+                <label class="d-block" for="message">Feel free to write:</label>
+                <input 
+                    type="text"
+                    id="message"
+                    name="message"
+                    placeholder="Write here ..."
+                    class="form-control"
+                >
+            </div>
+
+            <div class="form-group">
+                <label class="d-block" for="files">Attach a file (optional): </label>
+                <input 
+                    type="file" 
+                    id="files" 
+                    name="files"
+                    accept="application/pdf"
+                    multiple
+                >
+            </div>
+
+            <div class="form-group" >
+                <button class="btn bg-green"  type="submit">send</button>
+                <input class="btn bg-orange" type="reset" value="clear"> 
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
