@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdullah Albishri CV</title>
+
+<style>
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  color: #333;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  overflow: hidden;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+header {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  color: #fff;
+  padding: 50px 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+header img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255,255,255,0.3);
+  transition: transform 0.4s ease;
+  animation: scaleIn 1s ease-out;
+}
+
+header img:hover {
+  transform: scale(1.1) rotate(5deg);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.section {
+  padding: 35px;
+  border-bottom: 1px solid #eee;
+  animation: fadeInUp 1s ease-out backwards;
+}
+
+.section:nth-child(2) { animation-delay: 0.2s; }
+.section:nth-child(3) { animation-delay: 0.4s; }
+.section:nth-child(4) { animation-delay: 0.6s; }
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  font-size: 22px;
+  border-left: 5px solid #4ca1af;
+  padding-left: 15px;
+}
+
+.section p {
+  line-height: 1.8;
+  color: #555;
+}
+
+.skills span {
+  display: inline-block;
+  background: #eef2f3;
+  color: #2c3e50;
+  padding: 8px 16px;
+  margin: 5px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #d1d8e0;
+}
+
+.skills span:hover {
+  background: #4ca1af;
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.hobbies {
+  display: flex;
+  gap: 15px;
+}
+
+.hobby {
+  flex: 1;
+  background: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+
+.hobby:hover {
+  background: #fff;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card h3 {
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #2c3e50;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+
+@media (max-width:700px){
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px;
+  }
+  .hobbies {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<img src='img abdullah.jpeg' alt="Abdullah Albishri">
+<div>
+<h1>Abdullah Albishri</h1>
+<p style="opacity: 0.9; font-size: 1.1rem;">IT Graduate | Customer Service Expert</p>
+<p>a.m.albshri22@gmail.com</p>
+</div>
+</header>
+
+<div class="section">
+<h2>About Me</h2>
+<p>I'm an Information Technology graduate (Class of 2023) with over 1.5 years of experience in customer service at Extensya. Working closely with customers helped me build strong communication and problem-solving skills. I'm passionate about technology, learning new things, and finding ways to improve user experience. I'm now looking for a new opportunity where I can grow, apply my IT background, and be part of a motivated team.</p>
+</div>
+
+<div class="section">
+<h2>Education</h2>
+<p><strong>Bachelor of Information Technology</strong> - University of Jeddah (2022)</p>
+</div>
+
+<div class="section">
+<h2>Experience</h2>
+<p><strong>Customer Service Representative at Extensya (Aviation Field)</strong><br>
+1 year and 7 months. Developed strong communication and problem-solving skills in a fast-paced environment.</p>
+</div>
+
+<div class="section skills">
+<h2>Skills</h2>
+<span>HTML</span>
+<span>CSS</span>
+<span>Python</span>
+<span>Problem Solving</span>
+<span>Communication</span>
+<span>Team Collaboration</span>
+</div>
+
+<div class="section">
+<h2>Hobbies</h2>
+<div class="hobbies">
+<div class="hobby">⚽ Football</div>
+<div class="hobby">🏊 Swimming</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Favorite Anime</h2>
+<div class="grid">
+<div class="card">
+<img src="black.jpeg" alt="Black Clover">
+<h3>Black Clover</h3>
+</div>
+<div class="card">
+<img src="one.jpeg" alt="One Piece">
+<h3>One Piece</h3>
+</div>
+<div class="card">
+<img src="dymon.jpeg" alt="Demon Slayer">
+<h3>Demon Slayer</h3>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Movies & Series</h2>
+<div class="grid">
+<div class="card">
+<img src="sutter.jpeg" alt="Shutter Island">
+<h3>Shutter Island</h3>
+</div>
+<div class="card">
+<img src="game.jpeg" alt="Game of Thrones">
+<h3>Game of Thrones</h3>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Gaming</h2>
+<div class="grid">
+<div class="card">
+<img src="battel.jpeg" alt="Battlefield 1">
+<h3>Battlefield 1</h3>
+</div>
+<div class="card">
+<img src="elden.jpeg" alt="Elden Ring">
+<h3>Elden Ring</h3>
+</div>
+</div>
+</div>
+
+<div class="section" style="background: #fcfcfc;">
+<h2>Contact</h2>
+<p><strong>Phone:</strong> 0552026634</p>
+<p><strong>Email:</strong> a.m.albshri22@gmail.com</p>
+</div>
+
+<footer>
+<p>© 2026 Abdullah Albishri - Designed with Passion</p>
+</footer>
+
+</div>
+
+</body>
+</html>
