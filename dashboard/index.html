@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logistics Dashboard - Integrations</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="dashboard-wrapper">
+    <div class="container-fluid px-0">
+      <div class="row g-0 min-vh-100">
+
+        <!-- Sidebar section-->
+        <aside class="col-12 col-lg-2 sidebar-col">
+          <div class="sidebar d-flex flex-column h-100">
+
+            <div>
+              <div class="brand d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center gap-2">
+                  <div class="brand-icon">
+                    <i class="bi bi-box-seam"></i>
+                  </div>
+                  <h5 class="mb-0 fw-bold">Logistics</h5>
+                </div>
+                <button class="icon-btn small-icon d-none d-lg-inline-flex">
+                  <i class="bi bi-layout-sidebar-inset"></i>
+                </button>
+              </div>
+
+              <nav class="sidebar-menu mt-4">
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-grid"></i> Control Tower</span>
+                </a>
+
+                <a href="#" class="menu-item d-flex justify-content-between align-items-center">
+                  <span><i class="bi bi-stars"></i> Generate Quote</span>
+                  <i class="bi bi-chevron-down small"></i>
+                </a>
+
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-truck"></i> Track Shipments</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-robot"></i> AI Console</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-people"></i> Customer Portal</span>
+                </a>
+
+                <div class="menu-label">INSIGHT & CONTROL</div>
+
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-file-earmark-text"></i> Documents</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-bar-chart"></i> Analytics</span>
+                </a>
+
+                <a href="#" class="menu-item active">
+                  <span><i class="bi bi-diagram-3"></i> Integrations</span>
+                </a>
+
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-cpu"></i> AI Training</span>
+                </a>
+              </nav>
+            </div>
+
+            <div class="sidebar-bottom mt-auto">
+              <div class="bottom-links">
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-gear"></i> Setting</span>
+                </a>
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-headset"></i> Get Help</span>
+                </a>
+                <a href="#" class="menu-item">
+                  <span><i class="bi bi-arrow-repeat"></i> Updates</span>
+                </a>
+              </div>
+
+              <div class="profile-card mt-3 d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center gap-2">
+                  <img
+                    src="https://i.pravatar.cc/100?img=12"
+                    class="profile-img"
+                    alt="profile"
+                  />
+                  <div>
+                    <h6 class="mb-0">Alex</h6>
+                    <small>Acme Logistics</small>
+                  </div>
+                </div>
+                <i class="bi bi-chevron-expand text-muted"></i>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main section-->
+         <main class="col-12 col-lg-10 main-col">
+          <div class="main-content">
+
+            <!-- Topbar section-->
+            <div class="topbar d-flex flex-column flex-xl-row justify-content-between align-items-xl-center gap-3">
+              <div>
+                <div class="breadcrumb-custom">
+                  <span>Dashboard</span>
+                  <i class="bi bi-chevron-right"></i>
+                  <span class="active">Integrations</span>
+                </div>
+              </div>
+
+              <div class="topbar-actions d-flex flex-wrap align-items-center gap-2 justify-content-xl-end">
+                <div class="search-box">
+                  <i class="bi bi-search"></i>
+                  <input type="text" placeholder="Search by cargo, shipping, user id etc" />
+                </div>
+
+                <button class="btn insight-btn">
+                  Get AI Insight <span class="ms-1">✨</span>
+                </button>
+
+                <button class="icon-btn">
+                  <i class="bi bi-bell"></i>
+                </button>
+
+                <button class="icon-btn position-relative">
+                  <i class="bi bi-envelope"></i>
+                  <span class="dot"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Header section-->
+            <div class="page-header d-flex flex-column flex-md-row justify-content-between align-items-md-start gap-3 mt-4">
+              <div>
+                <h1 class="page-title">Integrations</h1>
+                <p class="page-subtitle mb-0">
+                  Connect your freight operations with existing systems
+                </p>
+              </div>
+
+              <button class="btn add-btn">
+                <i class="bi bi-plus-lg"></i> Add New
+              </button>
+            </div>
+
+            <!-- Stats section-->
+            <div class="row g-3 mt-3">
+              <div class="col-12 col-md-6 col-xl-3">
+                <div class="stat-card">
+                  <div class="stat-head d-flex justify-content-between align-items-start">
+                    <span>Connected</span>
+                    <div class="stat-icon"><i class="bi bi-link-45deg"></i></div>
+                  </div>
+                  <div class="stat-main">
+                    <h2>45</h2>
+                    <p>Active integrations</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-3">
+                <div class="stat-card">
+                  <div class="stat-head d-flex justify-content-between align-items-start">
+                    <span>Syncing</span>
+                    <div class="stat-icon"><i class="bi bi-arrow-repeat"></i></div>
+                  </div>
+                  <div class="stat-main">
+                    <h2>5</h2>
+                    <p>In Progress</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-3">
+                <div class="stat-card">
+                  <div class="stat-head d-flex justify-content-between align-items-start">
+                    <span>Errore</span>
+                    <div class="stat-icon"><i class="bi bi-exclamation-circle"></i></div>
+                  </div>
+                  <div class="stat-main">
+                    <h2>1</h2>
+                    <p class="text-danger fw-semibold">Needs attention</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12 col-md-6 col-xl-3">
+                <div class="stat-card">
+                  <div class="stat-head d-flex justify-content-between align-items-start">
+                    <span>Available</span>
+                    <div class="stat-icon"><i class="bi bi-cloud-arrow-down"></i></div>
+                  </div>
+                  <div class="stat-main">
+                    <h2>54</h2>
+                    <p>More to add</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Carrier apis section-->
+             <section class="content-card mt-4">
+              <div class="section-header d-flex justify-content-between align-items-center mb-3">
+                <h5 class="mb-0">Carrier APIs</h5>
+                <a href="#" class="view-all">View All <i class="bi bi-arrow-up-right"></i></a>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-12 col-lg-4">
+                  <div class="carrier-card">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="d-flex gap-3">
+                        <div class="company-logo usa">🇺🇸</div>
+                        <div>
+                          <h6 class="mb-1">Maersk Line</h6>
+                          <a href="#" class="company-link">Maersk line.com <i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                      </div>
+                      <span class="status-pill success"><i class="bi bi-check-circle"></i> Connected</span>
+                    </div>
+
+                    <p class="carrier-desc">
+                      AI-powered document generation and management
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                      <button class="btn btn-soft">View Integration</button>
+                      <button class="icon-btn small-icon">
+                        <i class="bi bi-gear"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                  <div class="carrier-card">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="d-flex gap-3">
+                        <div class="company-logo plane">✈️</div>
+                        <div>
+                          <h6 class="mb-1">Maersk Line</h6>
+                          <a href="#" class="company-link">Maersk line.com <i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                      </div>
+                      <span class="status-pill info"><i class="bi bi-arrow-repeat"></i> Syncing</span>
+                    </div>
+
+                    <p class="carrier-desc">
+                      AI-powered document generation and management
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                      <button class="btn btn-soft">View Integration</button>
+                      <button class="icon-btn small-icon">
+                        <i class="bi bi-gear"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 col-lg-4">
+                  <div class="carrier-card">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="d-flex gap-3">
+                        <div class="company-logo usa">🇺🇸</div>
+                        <div>
+                          <h6 class="mb-1">Maersk Line</h6>
+                          <a href="#" class="company-link">Maersk line.com <i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                      </div>
+                      <span class="status-pill danger"><i class="bi bi-exclamation-circle"></i> Errors</span>
+                    </div>
+
+                    <p class="carrier-desc">
+                      AI-powered document generation and management
+                    </p>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                      <button class="btn btn-soft">View Integration</button>
+                      <button class="icon-btn small-icon">
+                        <i class="bi bi-gear"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- System Integrations section-->
+             <section class="content-card mt-4 mb-4">
+              <div class="section-header d-flex justify-content-between align-items-center mb-3">
+                <h5 class="mb-0">System Integrations</h5>
+                <div class="d-flex gap-2">
+                  <button class="icon-btn small-icon"><i class="bi bi-funnel"></i></button>
+                  <button class="icon-btn small-icon"><i class="bi bi-grid-3x3-gap"></i></button>
+                  <button class="icon-btn small-icon"><i class="bi bi-three-dots-vertical"></i></button>
+                </div>
+              </div>
+
+              <div class="integration-list">
+                <div class="integration-row">
+                  <div class="integration-left">
+                    <div class="integration-logo sf">S</div>
+                    <div>
+                      <h6>Salesforce CRM</h6>
+                      <p>Customer relationship management</p>
+                    </div>
+                  </div>
+
+                  <div class="integration-right">
+                    <span class="tag-badge">CRM</span>
+                    <span class="status-pill success"><i class="bi bi-check-circle"></i> Connected</span>
+                    <button class="btn config-btn">Configure</button>
+                  </div>
+                </div>
+
+                <div class="integration-row">
+                  <div class="integration-left">
+                    <div class="integration-logo sap">SAP</div>
+                    <div>
+                      <h6>SAP TMS</h6>
+                      <p>Transportation management system</p>
+                    </div>
+                  </div>
+
+                  <div class="integration-right">
+                    <span class="tag-badge">TMS</span>
+                    <span class="status-pill success"><i class="bi bi-check-circle"></i> Connected</span>
+                    <button class="btn config-btn">Configure</button>
+                  </div>
+                </div>
+
+                <div class="integration-row">
+                  <div class="integration-left">
+                    <div class="integration-logo oracle">O</div>
+                    <div>
+                      <h6>Oracle ERP</h6>
+                      <p>Enterprise resource planning</p>
+                    </div>
+                  </div>
+
+                  <div class="integration-right">
+                    <span class="tag-badge">ERP</span>
+                    <span class="status-pill info"><i class="bi bi-arrow-repeat"></i> Syncing</span>
+                    <button class="btn config-btn">Configure</button>
+                  </div>
+                </div>
+
+                <div class="integration-row">
+                  <div class="integration-left">
+                    <div class="integration-logo ms">D</div>
+                    <div>
+                      <h6>Microsoft Dynamics</h6>
+                      <p>Business applications</p>
+                    </div>
+                  </div>
+
+                  <div class="integration-right">
+                    <span class="tag-badge">ERP</span>
+                    <span class="status-pill danger"><i class="bi bi-exclamation-circle"></i> Errors</span>
+                    <button class="btn config-btn">Configure</button>
+                  </div>
+                </div>
+
+                <div class="integration-row">
+                  <div class="integration-left">
+                    <div class="integration-logo slack">#</div>
+                    <div>
+                      <h6>Slack</h6>
+                      <p>Team communication</p>
+                    </div>
+                  </div>
+
+                  <div class="integration-right">
+                    <span class="tag-badge">Communication</span>
+                    <span class="status-pill success"><i class="bi bi-check-circle"></i> Connected</span>
+                    <button class="btn config-btn">Configure</button>
+                  </div>
+                </div>
+
+                <div class="integration-row">
+                  <div class="integration-left">
+                    <div class="integration-logo shopify">S</div>
+                    <div>
+                      <h6>Shopify</h6>
+                      <p>E-commerce platform</p>
+                    </div>
+                  </div>
+
+                  <div class="integration-right">
+                    <span class="tag-badge">E-commerce</span>
+                    <span class="status-pill success"><i class="bi bi-check-circle"></i> Connected</span>
+                    <button class="btn config-btn">Configure</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
